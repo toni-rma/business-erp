@@ -101,4 +101,4 @@ cd backend-core
 
 ## License
 
-This project is open source and available under the [MIT License](LICENSE).
+This project is open source and available under the GNU GENERAL PUBLIC LICENSE.
