@@ -52,31 +52,6 @@ This repository is organized as a **monorepo** to keep all services and clients 
 
 ---
 
-## Getting Started
-
-> *Setup instructions will be updated once the Docker Compose and Flyway database configuration are completed.*
-
-### Prerequisites
-* Java 21 (JDK)
-* Docker & Docker Compose
-* Git
-
-### Running Locally (Coming Soon)
-```bash
-# 1. Clone the repository
-git clone https://github.com/<your-username>/<your-repo-name>.git
-cd <your-repo-name>
-
-# 2. Start PostgreSQL container
-docker compose up -d
-
-# 3. Run the Spring Boot backend
-cd backend-core
-./mvnw spring-boot:run
-```
-
----
-
 ## Roadmap
 
 ### Phase 1: Inventory Management MVP
